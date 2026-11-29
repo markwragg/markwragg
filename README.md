@@ -5,7 +5,7 @@ PS> Get-Engineer -Name 'Mark Wragg' | Format-List
 
 Location : Hampshire, UK
 Likes    : PowerShell, Pester, Automation, Security
-Building : awesome-powershell-modules, AzureCAF, ModuleManager
+Building : awesome-powershell-modules, AzureCAF, ModuleManager, Bylaw
 Writing  : https://wragg.io
 ```
 
@@ -17,11 +17,12 @@ Most of what's here started out as a personal or professional problem I needed t
 
 - [awesome-powershell-modules](https://github.com/markwragg/awesome-powershell-modules) - a curated list of PowerShell modules worth knowing about
 - [AzureCAF](https://github.com/markwragg/PowerShell-AzureCAF) - a module that generates Azure resource names following the Cloud Adoption Framework naming recommendations
+- [Bylaw](https://github.com/markwragg/PowerShell-Bylaw) - a module that gives Azure Policy authors a Pester-style DSL for writing policy definitions
 - [ModuleManager](https://github.com/markwragg/PowerShell-ModuleManager) - a module for seeing, updating and cleaning up your installed PowerShell modules, with an interactive terminal UI
 
 ## 📦 Things I've built
 
-I currently maintain 19 modules on the [PowerShell Gallery](https://www.powershellgallery.com/profiles/markwragg), which have been downloaded over <!--DOWNLOADS-->2.1 million<!--/DOWNLOADS--> times between them. A few favourites:
+I currently maintain 20 modules on the [PowerShell Gallery](https://www.powershellgallery.com/profiles/markwragg), which have been downloaded over <!--DOWNLOADS-->2.1 million<!--/DOWNLOADS--> times between them. A few favourites:
 
 <!--MODULES-->
 | Module | What it does | Latest Version | Downloads |
