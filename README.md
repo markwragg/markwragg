@@ -5,7 +5,7 @@ PS> Get-Engineer -Name 'Mark Wragg' | Format-List
 
 Location : Hampshire, UK
 Likes    : PowerShell, Pester, Automation, Security
-Building : awesome-powershell-modules, AzureCAF, ModuleManager, Bylaw
+Building : AzureCAF, Bylaw, ModuleManager
 Writing  : https://wragg.io
 ```
 
