@@ -38,9 +38,9 @@ I currently maintain 20 modules on the [PowerShell Gallery](https://www.powershe
 ## ✍️ Latest from the blog
 
 <!--POSTS-->
+- [Introducing Bylaw: a PowerShell DSL for Azure Policy](https://wragg.io/bylaw-a-powershell-dsl-for-azure-policy/)
 - [Celebrating 20 Years of PowerShell](https://wragg.io/20-years-of-powershell/)
 - [Building a self-maintaining Awesome List with GitHub Actions and Claude](https://wragg.io/awesome-powershell-modules/)
-- [Speed up Azure DevOps pipelines with the Cache task](https://wragg.io/speed-up-azure-devops-pipelines-with-cache-task/)
 <!--/POSTS-->
 
 More at [wragg.io](https://wragg.io).
