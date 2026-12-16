@@ -38,9 +38,9 @@ I currently maintain 20 modules on the [PowerShell Gallery](https://www.powershe
 ## ✍️ Latest from the blog
 
 <!--POSTS-->
+- [Getting started with Bylaw: A PowerShell DSL for authoring Azure Policy](https://wragg.io/getting-started-with-bylaw-for-azure-policy/)
 - [Introducing Bylaw: a PowerShell DSL for Azure Policy](https://wragg.io/bylaw-a-powershell-dsl-for-azure-policy/)
 - [Celebrating 20 Years of PowerShell](https://wragg.io/20-years-of-powershell/)
-- [Building a self-maintaining Awesome List with GitHub Actions and Claude](https://wragg.io/awesome-powershell-modules/)
 <!--/POSTS-->
 
 More at [wragg.io](https://wragg.io).
